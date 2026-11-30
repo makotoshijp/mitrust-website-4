@@ -971,6 +971,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 .cases-page .cases-contact h2{font-size:clamp(24px,3.5vw,36px);margin-bottom:20px}
 .cases-page .cases-contact .btn{margin-top:24px}
 </style>
+<link rel="stylesheet" href="/mi-cta.css"/>
 </head>
 <body id="top" class="cases-page">
 <header class="site-head">
@@ -989,7 +990,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 <a class="nv" href="/cases" aria-current="page">実績・変革テーマ</a>
 <a class="nv" href="/founder">CEOプロフィール</a>
 <a class="nv" href="/about">会社概要</a>
-<a class="cta" href="/#contact">まず相談する</a>
+<a class="cta" href="/#contact" data-cta-location="header">まず相談する</a>
 </nav>
 <button aria-expanded="false" aria-label="メニューを開く" class="menu-btn" id="menuBtn">
 <span></span><span></span><span></span>
@@ -1005,7 +1006,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 <a href="/founder">CEOプロフィール</a>
 <a href="/about">会社概要</a>
 <div class="m-sub">
-<a class="m-cta" href="/#contact">まず相談する</a>
+<a class="m-cta" href="/#contact" data-cta-location="mobile_menu">まず相談する</a>
 </div>
 </div>
 <main>
@@ -1047,6 +1048,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 </article>
 </div>
 </div>
+<div class="mi-cta-band"><p class="mi-cta-heading">貴社にも同様の課題がありませんか？</p><p class="mi-cta-copy">掲載事例に近い課題や、これから取り組む変革テーマについてご相談いただけます。</p><div class="mi-cta-actions"><a class="btn btn-solid" href="/#contact" data-cta-location="cases_mid">同様の課題について相談する <span class="arr" aria-hidden="true">→</span></a></div></div>
 <div class="case-block">
 <div class="blk-head reveal"><span class="blk-en">Focus Themes</span><span class="blk-ja">現在取り組んでいる変革テーマ — 案件ステータスではなく、継続的に向き合う経営テーマ</span></div>
 <div class="prop-rows">
@@ -1080,7 +1082,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 </div>
 </div>
 </section>
-<section class="navy cases-contact"><div class="container"><h2>経営・事業の変革についてご相談ください</h2><p>課題がまだ明確になっていない段階からでもご相談いただけます。</p><a class="btn btn-solid" href="/#contact">まず相談する <span class="arr">→</span></a></div></section>
+<section class="navy cases-contact"><div class="container"><h2>経営・事業の変革についてご相談ください</h2><p>課題がまだ明確になっていない段階からでもご相談いただけます。</p><a class="btn btn-solid" href="/#contact" data-cta-location="cases_end">同様の課題について相談する <span class="arr" aria-hidden="true">→</span></a></div></section>
 </main>
 <footer class="footer navy">
 <div class="container">
@@ -1136,5 +1138,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 </script>
 <script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79"}' integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" type="module"></script>
 
+<div class="mi-cta-mobile" data-mi-mobile><a class="mi-cta-mobile-link" href="/#contact" data-cta-location="mobile_fixed">まず相談する <span class="arr" aria-hidden="true">→</span></a></div>
+<script src="/mi-cta.js" defer></script>
 </body>
 </html>

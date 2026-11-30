@@ -1,0 +1,26 @@
+/* MI Trust conversion paths — existing visual identity */
+.mi-cta-band{margin:clamp(32px,5vw,56px) 0 0;padding:clamp(24px,4vw,40px) 12px;text-align:center;border-top:1px solid var(--line,rgba(26,27,30,.14));border-bottom:1px solid var(--line,rgba(26,27,30,.14));}
+.mi-cta-band .mi-cta-heading{font-family:var(--serif,inherit);font-size:clamp(18px,2.5vw,25px);font-weight:700;line-height:1.55;color:var(--ink,#1a1b1e);margin:0 0 10px;}
+.mi-cta-band .mi-cta-copy{font-size:14px;line-height:1.9;color:var(--ink-2,#41434a);margin:0 auto;max-width:42em;}
+.mi-cta-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin-top:22px;}
+.mi-cta-founder-actions{justify-content:flex-start}
+.mi-cta-band .btn,.mi-cta-founder-actions .btn{max-width:100%;min-height:48px;white-space:normal;justify-content:center;text-align:center;box-sizing:border-box}
+.svc .mi-cta-inline{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:22px;padding-top:16px;padding-bottom:4px;border-top:1px solid var(--line);color:var(--seal-deep,#8c3a26);font-size:14px;font-weight:700;line-height:1.6;min-height:44px;text-decoration:none}
+.svc .mi-cta-inline:hover{text-decoration:underline}
+.mi-cta-inline:focus-visible,.mi-cta-mobile-link:focus-visible,.mi-cta-actions a:focus-visible{outline:2px solid var(--seal,#b04a33);outline-offset:4px}
+.mi-cta-page-end{padding:0 0 clamp(48px,7vw,80px)}
+.mi-cta-page-end .mi-cta-band{margin-top:0}
+.c-block + .mi-cta-band{margin:36px 0}
+.mi-cta-band + .c-block,.mi-cta-band + .c-linkblock{margin-top:36px}
+.cases-page .mi-cta-band{margin-bottom:clamp(32px,5vw,56px)}
+.direct-contact{flex-wrap:wrap}
+.mi-cta-mobile{display:none}
+@media(max-width:900px){
+ body:has(.mi-cta-mobile){padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+ .mi-cta-mobile{display:flex;position:fixed;z-index:80;bottom:0;left:0;right:0;background:var(--paper,#f5f3ed);border-top:1px solid var(--line,rgba(26,27,30,.14));padding:8px 16px calc(8px + env(safe-area-inset-bottom,0px));justify-content:center;box-shadow:0 -4px 20px rgba(23,34,46,.06)}
+ .mi-cta-mobile[hidden],body:has(.mobile-nav.open) .mi-cta-mobile{display:none}
+ .mi-cta-mobile-link{display:flex;align-items:center;justify-content:center;gap:14px;background:var(--navy,#17222e);color:var(--paper,#f5f3ed);font-size:14px;font-weight:700;text-decoration:none;min-height:46px;width:100%;max-width:420px;padding:0 16px;box-sizing:border-box}
+ .mi-cta-mobile-link:hover{background:var(--seal-deep,#8c3a26);color:#fff}
+ .mi-cta-actions{gap:10px}
+}
+@media(max-width:480px){.mi-cta-actions .btn{width:100%}.mi-cta-band{padding-inline:8px}}
