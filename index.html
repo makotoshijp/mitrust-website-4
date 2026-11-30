@@ -961,10 +961,10 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 <link rel="stylesheet" href="/mi-cta.css"/>
 </head>
 <body id="top">
-<script>if (window.location.hash === "#cases") window.location.replace("/cases");</script>
+<script>(function(){var routes={"#solve":"/challenges","#approach":"/approach","#services":"/services","#process":"/approach","#engagement":"/services","#cases":"/cases","#contact":"/contact"};function move(){var dest=routes[window.location.hash];if(dest)window.location.replace(dest+window.location.search);}move();window.addEventListener("hashchange",move);})();</script>
 <header class="site-head">
 <div class="container head-in">
-<a aria-label="MIトラスト合同会社 ホーム" class="brand" href="#top">
+<a aria-label="MIトラスト合同会社 ホーム" class="brand" href="/">
 <img alt="MIトラスト" src="/logo.png"/>
 <span class="bn">
 <span class="bn-jp">MIトラスト</span>
@@ -972,13 +972,13 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 </span>
 </a>
 <nav aria-label="メインナビゲーション" class="head-nav">
-<a class="nv" href="#solve">課題</a>
-<a class="nv" href="#approach">アプローチ</a>
-<a class="nv" href="#services">支援領域</a>
+<a class="nv" href="/challenges">課題</a>
+<a class="nv" href="/approach">アプローチ</a>
+<a class="nv" href="/services">支援領域</a>
 <a class="nv" href="/cases">実績・変革テーマ</a>
 <a class="nv" href="/founder">CEOプロフィール</a>
 <a class="nv" href="/about">会社概要</a>
-<a class="cta" href="#contact" data-cta-location="header">まず相談する</a>
+<a class="cta" href="/contact" data-cta-location="header">まず相談する</a>
 </nav>
 <button aria-expanded="false" aria-label="メニューを開く" class="menu-btn" id="menuBtn">
 <span></span><span></span><span></span>
@@ -986,15 +986,15 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 </div>
 </header>
 <div aria-label="モバイルメニュー" class="mobile-nav" id="mobileNav">
-<a href="#solve">課題を構造化する</a>
-<a href="#approach">3層アプローチ</a>
-<a href="#services">4つの支援領域</a>
-<a href="#process">進め方</a>
+<a href="/challenges">課題を構造化する</a>
+<a href="/approach">3層アプローチ</a>
+<a href="/services">4つの支援領域</a>
+
 <a href="/cases">支援実績・変革テーマ</a>
 <a href="/founder">CEOプロフィール</a>
 <a href="/about">会社概要</a>
 <div class="m-sub">
-<a class="m-cta" href="#contact" data-cta-location="mobile_menu">まず相談する</a>
+<a class="m-cta" href="/contact" data-cta-location="mobile_menu">まず相談する</a>
 </div>
 </div>
 <main>
@@ -1019,152 +1019,13 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 </div>
 </div>
 </section>
-<section class="section solve" id="solve">
-<div class="container">
-<div class="eyebrow reveal"><span class="seal"></span><span class="tag">What we solve</span><span class="hair"></span></div>
-<p class="statement reveal">いま多くの企業で起きているのは、<br class="pc-only"/>「<span class="q nowrap">戦略がない</span>」ことではなく、<br class="pc-only"/>「<span class="q nowrap">実行が変わらない</span>」ことです。</p>
-<p class="lead reveal">中期計画やDX・AI方針はある。それでも、マネジメントの判断や現場の行動が従来のままであれば、変革は進みません。MIトラストは、その断絶を構造化し、動く仕組みに変えます。</p>
-<div class="pain-grid">
-<div class="pain reveal"><span class="pn">i.</span><h3>戦略と現場の断絶</h3><p>目指す姿は示されているが、部門・管理職・現場の具体行動やKPIまで落ちていない。</p></div>
-<div class="pain reveal"><span class="pn">ii.</span><h3>御用聞き型営業から抜け出せない</h3><p>顧客の依頼やJDへの対応に終始し、経営課題を起点とした提案やCxOとの対話に転換できない。</p></div>
-<div class="pain reveal"><span class="pn">iii.</span><h3>AI活用がPoCで止まる</h3><p>生成AI・<span class="nowrap">AIエージェント</span>を試しているが、データ・業務・役割設計とつながらず、スケールしない。</p></div>
-<div class="pain reveal"><span class="pn">iv.</span><h3>変革を担う人材が育たない</h3><p>正解を待つ、与えられた範囲だけを確実にこなす。仮説を置き、80%で前に進める人材が不足している。</p></div>
-</div>
-<div class="note reveal"><span class="seal"></span><p>経営課題を「経営・マネジメント・現場」の3層で分解し、同時に動かす。制度だけ、研修だけ、システムだけでは変わりません。課題・役割・KPI・行動をつなぎ、現場で検証しながら変革を進めます。</p></div>
-<div class="mi-cta-band"><p class="mi-cta-heading">貴社にも同様の課題がありませんか？</p><p class="mi-cta-copy">課題が明確になっていない段階からでもご相談いただけます。</p><div class="mi-cta-actions"><a class="btn btn-solid" href="/#contact" data-cta-location="home_challenges">まず相談する <span class="arr" aria-hidden="true">→</span></a></div></div>
-</div>
-</section>
-<section class="section navy" id="approach">
-<div class="container">
-<div class="eyebrow reveal"><span class="seal"></span><span class="tag">Approach</span><span class="hair"></span></div>
-<h2 class="sec-title reveal"><span class="nowrap">経営・マネジメント・現場</span>を、<br class="pc-only"/>1つの設計としてつなぐ</h2>
-<p class="lead reveal">戦略を描くことより、戦略が現場で使われる状態をつくる。経営層との壁打ち、管理職との設計、現場での実践・レビューまでを一気通貫で行います。必要に応じてAIや外部有識者も組み込みます。</p>
-<div class="thread">
-<div class="t-head reveal"><span class="tk">MI TRUST — ONE DESIGN, THREE LAYERS</span><span class="hair"></span></div>
-<div class="layers">
-<div class="layer reveal">
-<div>
-<div class="l-lv">LEVEL 1</div>
-<div class="l-name">経営</div>
-<div class="l-what">何を変えるかを決める</div>
-</div>
-<div class="l-body">
-<p>目指す姿、事業モデル、優先課題、投資テーマ、重要KPIを言語化し、変革の北極星を定めます。</p>
-<div class="l-tags"><span>経営アジェンダ</span><span>投資判断</span><span>事業モデル</span><span>重要KPI</span></div>
-</div>
-</div>
-<div class="layer reveal">
-<div>
-<div class="l-lv">LEVEL 2</div>
-<div class="l-name">マネジメント</div>
-<div class="l-what">動く仕組みに変える</div>
-</div>
-<div class="l-body">
-<p>組織・役割・会議・意思決定・目標管理を再設計し、現場が迷わず判断できる運営モデルへ落とします。</p>
-<div class="l-tags"><span>組織・役割設計</span><span>会議体</span><span>意思決定プロセス</span><span>目標管理</span></div>
-</div>
-</div>
-<div class="layer reveal">
-<div>
-<div class="l-lv">LEVEL 3</div>
-<div class="l-name">現場</div>
-<div class="l-what">行動と成果に変える</div>
-</div>
-<div class="l-body">
-<p>アカウントプラン、提案、PoC、ワークショップ、ロープレ、週次レビュー等を通じて実行・改善を回します。</p>
-<div class="l-tags"><span>アカウントプラン</span><span>PoC</span><span>ワークショップ</span><span>週次レビュー</span></div>
-</div>
-</div>
-</div>
-</div>
-<div class="ai-lever reveal">
-<span class="seal"></span>
-<div>
-<h3>AIは「代替」ではなく、<span class="red">変革速度を上げるレバレッジ</span>として使う。</h3>
-<p>調査、仮説展開、情報整理、提案生成、標準化をAIで加速し、人は問い・判断・交渉・関係構築に集中します。</p>
-</div>
-</div>
-</div>
-</section>
-<section class="section" id="services">
-<div class="container">
-<div class="eyebrow reveal"><span class="seal"></span><span class="tag">Services</span><span class="hair"></span></div>
-<h2 class="sec-title reveal">現在のMIトラストを表す、4つの支援領域</h2>
-<p class="lead reveal">個別メニューを売るのではなく、経営課題に応じて必要な領域を組み合わせます。構想・組織・営業・人材・AIを分断しないことが特徴です。</p>
-<div class="svc-grid">
-<article class="svc reveal">
-<span class="svc-no">01</span><span class="svc-en">Management &amp; Business</span>
-<h3>経営・事業変革</h3>
-<p>As-Is / To-Beとギャップを明確にし、経営アジェンダ、事業戦略、実行上のボトルネックを構造化。構想を実行計画まで落とします。</p>
-<ul>
-<li>経営課題・中計の構造化、優先順位づけ</li>
-<li>新規事業・ソリューション事業の成長シナリオ</li>
-<li>PoCからScaleへのロードマップ設計</li>
-<li>KPI・役割・意思決定プロセス設計</li>
-</ul>
-<div class="mi-cta-service"><a class="btn btn-solid" href="/?topic=business#contact" data-cta-location="home_service_business" data-cta-topic="business">経営・事業変革について相談する <span class="arr" aria-hidden="true">→</span></a></div>
-</article>
-<article class="svc reveal">
-<span class="svc-no">02</span><span class="svc-en">Sales &amp; Account</span>
-<h3>営業・アカウント変革</h3>
-<p>「案件を待つ営業」から「顧客の経営課題を起点に市場をつくる営業」へ。アカウント戦略、役割、提案、対話の型を変えます。</p>
-<ul>
-<li>JD型営業からソリューション型営業への転換</li>
-<li>アカウントプラン・重点顧客戦略</li>
-<li>CxO向け仮説・メッセージ・ロールプレイ</li>
-<li>AE / AS / CS等の営業役割・組織設計</li>
-</ul>
-<div class="mi-cta-service"><a class="btn btn-solid" href="/?topic=sales#contact" data-cta-location="home_service_sales" data-cta-topic="sales">営業変革について相談する <span class="arr" aria-hidden="true">→</span></a></div>
-</article>
-<article class="svc reveal">
-<span class="svc-no">03</span><span class="svc-en">Leadership &amp; People</span>
-<h3>変革人材・リーダー育成</h3>
-<p>座学中心の研修ではなく、参加者が実際の業務テーマを持ち込み、経営視点・仮説思考・アジャイルな実行力を身につける実践型プログラムです。</p>
-<ul>
-<li>事業創造・変革リーダーシッププログラム</li>
-<li>部長・課長層向け実践ワークショップ</li>
-<li>個別メンタリング・評価・成果可視化</li>
-<li>有識者対話・仮想CxOロールプレイ</li>
-</ul>
-<div class="mi-cta-service"><a class="btn btn-solid" href="/?topic=leadership#contact" data-cta-location="home_service_leadership" data-cta-topic="leadership">リーダー育成について相談する <span class="arr" aria-hidden="true">→</span></a></div>
-</article>
-<article class="svc reveal">
-<span class="svc-no">04</span><span class="svc-en">AI &amp; Operating Model</span>
-<h3>AI活用・業務変革</h3>
-<p>AIを単体導入するのではなく、「どの業務を、誰が、どのデータで、どう変えるか」まで設計。現場の仕事の進め方そのものを変えます。</p>
-<ul>
-<li>生成AI・<span class="nowrap">AIエージェント</span>活用テーマ設計</li>
-<li>データ整備と業務プロセスの接続</li>
-<li>営業・提案・人材検索等のAI標準化</li>
-<li>ウォーターフォールからアジャイルへの行動変革</li>
-</ul>
-<div class="mi-cta-service"><a class="btn btn-solid" href="/?topic=ai#contact" data-cta-location="home_service_ai" data-cta-topic="ai">AI・業務変革について相談する <span class="arr" aria-hidden="true">→</span></a></div>
-</article>
-</div>
-</div>
-</section>
-<section class="section process" id="process">
-<div class="container">
-<div class="eyebrow reveal"><span class="seal"></span><span class="tag">How we work</span><span class="hair"></span></div>
-<h2 class="sec-title reveal">構想から自走化まで、4つのフェーズで前に進める</h2>
-<div class="proc-grid">
-<div class="proc reveal"><span class="p-no">01</span><h3>課題を言語化する</h3><p>経営層・関係者との対話から、表層課題と真因、制約条件を整理します。</p></div>
-<div class="proc reveal"><span class="p-no">02</span><h3>変革テーマを設計する</h3><p>As-Is / To-Be、ギャップ、優先順位、KPI、実行仮説を明確にします。</p></div>
-<div class="proc reveal"><span class="p-no">03</span><h3>現場で試す</h3><p>実案件・実業務を使って施策を実行し、短いサイクルでレビューします。</p></div>
-<div class="proc reveal"><span class="p-no">04</span><h3>仕組みにして残す</h3><p>役割、テンプレート、会議体、評価・育成に落とし込み、社内で回る状態へ。</p></div>
-</div>
-</div>
-</section><section class="section" id="engagement"><div class="container">
-<div class="eyebrow reveal"><span class="seal"></span><span class="tag">Engagement</span><span class="hair"></span></div>
-<h2 class="sec-title reveal">支援の形</h2>
-<p class="lead reveal">単発の研修メニューではなく、課題の重さと実行範囲に合わせて関与の形を設計します</p>
-<div class="engagement-grid">
-<article class="engagement-card reveal"><span class="e-no">01</span><span class="e-en">Executive Advisory</span><h3>エグゼクティブ・アドバイザリー</h3><span class="e-period">標準 3〜6ヶ月</span><p>経営者・事業責任者との対話を軸に、経営課題の構造化、意思決定、優先順位、変革テーマを継続的に整理します</p></article>
-<article class="engagement-card reveal"><span class="e-no">02</span><span class="e-en">Program Design &amp; Delivery</span><h3>プログラム設計・実施</h3><span class="e-period">標準 2〜6ヶ月</span><p>部長・課長・選抜人材を対象に、実案件を使ったワークショップ、CxO対話、ロールプレイ、個別メンタリングを組み合わせます</p></article>
-<article class="engagement-card reveal"><span class="e-no">03</span><span class="e-en">Transformation Advisory</span><h3>変革アドバイザリー</h3><span class="e-period">標準 6ヶ月〜</span><p>経営・マネジメント・現場をつなぎ、組織・役割・KPI・営業・AI活用まで実装と定着を継続的に伴走します</p></article>
-</div><p class="engagement-note reveal">※ 期間・回数・関与人数はテーマと組織規模に応じて個別設計します</p>
-<div class="mi-cta-band"><p class="mi-cta-heading">貴社の課題に応じた支援の形をご提案します。</p><div class="mi-cta-actions"><a class="btn btn-solid" href="/#contact" data-cta-location="home_engagement">まず相談する <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-ghost" href="/cases">実績・変革テーマを見る <span class="arr" aria-hidden="true">→</span></a></div></div>
-</div></section>
+<section class="section mi-home-overview"><div class="container"><div class="eyebrow reveal"><span class="seal"></span><span class="tag">What we do</span><span class="hair"></span></div><h2 class="sec-title reveal">MIトラストの変革支援</h2><div class="mi-overview-grid"><article class="mi-overview-card"><span class="mi-overview-no">01</span><p class="mi-overview-en">What we solve</p><h3>課題</h3><p class="mi-overview-copy">戦略と現場の断絶、営業変革、AIの実装、変革人材の不足。経営課題を構造化し、実行を阻む要因を明確にします。</p><a class="btn btn-ghost" href="/challenges">課題を詳しく見る <span class="arr" aria-hidden="true">→</span></a></article>
+<article class="mi-overview-card"><span class="mi-overview-no">02</span><p class="mi-overview-en">Approach</p><h3>アプローチ</h3><p class="mi-overview-copy">経営・マネジメント・現場を一つの設計としてつなぎ、構想から現場実装、自走化まで進めます。</p><a class="btn btn-ghost" href="/approach">アプローチを見る <span class="arr" aria-hidden="true">→</span></a></article>
+<article class="mi-overview-card"><span class="mi-overview-no">03</span><p class="mi-overview-en">Services</p><h3>支援領域</h3><p class="mi-overview-copy">経営・事業、営業・アカウント、変革人材・リーダー育成、AI・業務変革の4領域から、必要な支援を組み合わせます。</p><a class="btn btn-ghost" href="/services">支援領域を見る <span class="arr" aria-hidden="true">→</span></a></article>
+<article class="mi-overview-card"><span class="mi-overview-no">04</span><p class="mi-overview-en">Cases &amp; Focus Themes</p><h3>実績・変革テーマ</h3><p class="mi-overview-copy">支援実績と現在取り組んでいる経営テーマを、守秘義務に配慮した形でご紹介します。</p><a class="btn btn-ghost" href="/cases">実績・変革テーマを見る <span class="arr" aria-hidden="true">→</span></a></article></div></div></section>
+
+
+
 <section class="section why" id="why">
 <div class="container">
 <div class="eyebrow reveal"><span class="seal"></span><span class="tag">Why MI Trust</span><span class="hair"></span></div>
@@ -1185,7 +1046,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 <p class="pull reveal">経営者の頭の中にある<span class="red">「まだ言葉になっていない課題」</span>を、現場が動ける変革テーマに変える</p>
 <p class="found-bio reveal">半導体の現場営業から、アームでのIPライセンス、GartnerでのCxOアドバイザリーまで20年以上。経営層との議論から現場の実行まで、CEO自身が案件に入ります</p>
 <div class="company-strip reveal"><div class="company-chip">GARTNER</div><div class="company-chip">ARM</div><div class="company-chip">MICRON</div><div class="company-chip">STMICROELECTRONICS</div></div>
-<div class="founder-more reveal mi-cta-actions mi-cta-founder-actions"><a class="btn btn-solid" href="/#contact" data-cta-location="home_founder">CEOに直接相談する <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-ghost" href="/founder">詳しいプロフィール <span class="arr">→</span></a></div></div>
+<div class="founder-more reveal mi-cta-actions mi-cta-founder-actions"><a class="btn btn-solid" href="/contact" data-cta-location="home_founder">CEOに直接相談する <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-ghost" href="/founder">詳しいプロフィール <span class="arr">→</span></a></div></div>
 </div></div></section>
 <section class="seo-box">
 <div class="container">
@@ -1276,27 +1137,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 </div>
 </section>
 
-<section class="navy contact" id="contact"><div class="container"><div class="contact-layout">
-<div class="in"><h2 class="reveal"><span class="l-a">課題がまだ言語化</span><span class="l-b">できていなくても、</span><span class="l-c">その段階から</span><span class="l-d">ご相談ください</span></h2>
-<p class="c-sub reveal">テーマが固まりきっていない段階でも構いません。現在地と目指す姿を伺い、最初に整理すべき論点から一緒に確認します</p></div>
-<form class="contact-form reveal" id="contactForm" novalidate>
-<div class="form-fields">
-<div class="hp-field" aria-hidden="true"><label for="companyWebsite">Webサイト<input id="companyWebsite" name="_honey" tabindex="-1" autocomplete="off" type="text"/></label></div>
-<div class="form-row">
-<label for="contactCompany">会社名<input autocomplete="organization" id="contactCompany" name="company" placeholder="株式会社〇〇"/><span class="field-error" data-error-for="company" aria-live="polite"></span></label>
-<label for="contactName">お名前<span aria-hidden="true">*</span><input autocomplete="name" id="contactName" name="name" placeholder="山田 太郎" required minlength="1"/><span class="field-error" data-error-for="name" aria-live="polite"></span></label>
-</div>
-<div class="form-row">
-<label for="contactEmail">メールアドレス<span aria-hidden="true">*</span><input autocomplete="email" id="contactEmail" name="email" placeholder="name@company.com" required type="email" inputmode="email"/><span class="field-error" data-error-for="email" aria-live="polite"></span></label>
-<label for="contactTopic">ご相談テーマ<select id="contactTopic" name="topic"><option>未定・相談しながら整理したい</option><option>経営・事業変革</option><option>営業・アカウント変革</option><option>変革人材・リーダー育成</option><option>AI・業務変革</option><option>その他</option></select><span class="field-error" data-error-for="topic" aria-live="polite"></span></label>
-</div>
-<label for="contactMessage">お問い合わせ内容<span aria-hidden="true">*</span><textarea id="contactMessage" name="message" placeholder="現在の課題やご相談したいことをご記入ください" required minlength="1"></textarea><span class="field-error" data-error-for="message" aria-live="polite"></span></label>
-<div class="submit-row"><button class="btn btn-solid" id="contactSubmit" type="submit">送信する <span class="arr">→</span></button>
-<p class="form-note">ご入力いただいた内容は、お問い合わせへの対応のためにのみ利用します。<a href="/privacy">プライバシーポリシー</a></p></div>
-<div class="form-status error" id="contactError" role="alert" aria-live="assertive"><h3>送信できませんでした</h3><p>通信状況をご確認のうえ、もう一度お試しください</p></div>
-</div>
-<div class="form-status success" id="contactSuccess" role="status" aria-live="polite"><h3>お問い合わせありがとうございます</h3><p>お問い合わせを受け付けました<br/>内容を確認のうえ、ご連絡いたします</p></div>
-</form></div></div></section>
+<section class="navy contact mi-home-contact"><div class="container"><div class="in"><h2 class="reveal"><span class="l-a">課題がまだ言語化</span><span class="l-b">できていなくても、</span><span class="l-c">その段階から</span><span class="l-d">ご相談ください</span></h2><p class="c-sub reveal">テーマが固まりきっていない段階でも構いません。現在地と目指す姿を伺い、最初に整理すべき論点から一緒に確認します</p><div class="c-cta"><a class="btn btn-solid" href="/contact" data-cta-location="home_contact_end">まず相談する <span class="arr" aria-hidden="true">→</span></a></div></div></div></section>
 </main>
 <footer class="footer navy">
 <div class="container">
@@ -1305,10 +1146,10 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 <div>
 <h5>Service</h5>
 <ul>
-<li><a href="/#solve">課題の構造化</a></li>
-<li><a href="/#approach">アプローチ</a></li>
-<li><a href="/#services">支援領域</a></li>
-<li><a href="/#process">進め方</a></li>
+<li><a href="/challenges">課題の構造化</a></li>
+<li><a href="/approach">アプローチ</a></li>
+<li><a href="/services">支援領域</a></li>
+
 </ul>
 </div>
 <div>
@@ -1316,7 +1157,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 <ul>
 <li><a href="/cases">支援実績・変革テーマ</a></li>
 <li><a href="/founder">CEOプロフィール</a></li>
-<li><a href="/about">会社概要</a></li>
+<li><a href="/about">会社概要</a></li><li><a href="/column">コラム</a></li><li><a href="/contact">お問い合わせ</a></li>
 </ul>
 </div>
 </nav>
@@ -1351,92 +1192,7 @@ p,li,dd,.lead,.sec-note,.found-bio,.career-body,.policy-item p{
 })();
 </script>
 <script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79"}' integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" type="module"></script>
-<script>
-(function(){
-  var f=document.getElementById('contactForm');
-  if(!f) return;
-
-  var endpoint='https://formsubmit.co/ajax/makoto.ishikawa@mi-trust.net';
-  var btn=document.getElementById('contactSubmit');
-  var errorBox=document.getElementById('contactError');
-  var emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  var sending=false;
-
-  function field(name){ return f.elements[name]; }
-  function errorEl(name){ return f.querySelector('[data-error-for="'+name+'"]'); }
-  function setError(name,message){
-    var el=field(name), target=errorEl(name);
-    if(el) el.classList.toggle('is-invalid',Boolean(message));
-    if(el) el.setAttribute('aria-invalid',message?'true':'false');
-    if(target) target.textContent=message||'';
-  }
-  function clearErrors(){ ['company','name','email','topic','message'].forEach(function(n){setError(n,'');}); }
-  function validate(){
-    clearErrors();
-    var ok=true;
-    var name=(field('name').value||'').trim();
-    var email=(field('email').value||'').trim();
-    var message=(field('message').value||'').trim();
-    if(!name){ setError('name','お名前をご入力ください'); ok=false; }
-    if(!emailPattern.test(email)){ setError('email','メールアドレスをご確認ください'); ok=false; }
-    if(!message){ setError('message','お問い合わせ内容をご入力ください'); ok=false; }
-    return ok;
-  }
-  function setSending(state){
-    sending=state;
-    btn.disabled=state;
-    btn.setAttribute('aria-busy',state?'true':'false');
-    btn.innerHTML=state?'送信中…':'送信する <span class="arr">→</span>';
-  }
-  ['name','email','message'].forEach(function(n){
-    var el=field(n);
-    if(el) el.addEventListener('input',function(){ if(el.classList.contains('is-invalid')) validate(); });
-  });
-
-  f.addEventListener('submit',async function(e){
-    e.preventDefault();
-    if(sending) return;
-    errorBox.classList.remove('is-visible');
-    if(!validate()) return;
-
-    var honey=(field('_honey') && field('_honey').value || '').trim();
-    if(honey){
-      f.classList.add('is-complete');
-      return;
-    }
-
-    setSending(true);
-    try{
-      var payload={
-        '_subject':'【MIトラストWebサイト】お問い合わせ',
-        '_captcha':'false',
-        '_template':'basic',
-        '_replyto':field('email').value.trim(),
-        '会社名':field('company').value.trim(),
-        'お名前':field('name').value.trim(),
-        'メールアドレス':field('email').value.trim(),
-        'ご相談テーマ':field('topic').value,
-        'お問い合わせ内容':field('message').value.trim()
-      };
-      var response=await fetch(endpoint,{
-        method:'POST',
-        headers:{'Content-Type':'application/json','Accept':'application/json'},
-        body:JSON.stringify(payload)
-      });
-      var result={};
-      try{ result=await response.json(); }catch(_e){}
-      if(!response.ok || result.success===false) throw new Error(result.message||'submit failed');
-      if(window.MITrustCTA) window.MITrustCTA.recordLead();
-      f.classList.add('is-complete');
-      f.reset();
-    }catch(err){
-      errorBox.classList.add('is-visible');
-    }finally{
-      setSending(false);
-    }
-  });
-})();
-</script><div class="mi-cta-mobile" data-mi-mobile><a class="mi-cta-mobile-link" href="/#contact" data-cta-location="mobile_fixed">まず相談する <span class="arr" aria-hidden="true">→</span></a></div>
+<div class="mi-cta-mobile" data-mi-mobile><a class="mi-cta-mobile-link" href="/contact" data-cta-location="mobile_fixed">まず相談する <span class="arr" aria-hidden="true">→</span></a></div>
 <script src="/mi-cta.js" defer></script>
 </body>
 </html>

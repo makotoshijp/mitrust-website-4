@@ -18,11 +18,6 @@
     var t=a.dataset.ctaTopic||'general',position=a.dataset.ctaLocation;
     var data={cta_page:page,cta_location:position,cta_topic:t};
     save(data);event('cta_click',data);
-    if(form&&known(t)&&!e.defaultPrevented&&e.button===0&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
-      e.preventDefault();setTopic(t);
-      if(location.hash!=='#contact'){location.hash='contact';}
-      else{var contact=document.getElementById('contact');if(contact)contact.scrollIntoView({block:'start'});}
-    }
   });
   window.MITrustCTA={recordLead:function(){
     var last=source()||{};
