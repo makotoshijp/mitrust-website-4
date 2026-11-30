@@ -31,7 +31,7 @@
   }};
   var mobile=document.querySelector('[data-mi-mobile]');
   if(mobile){
-    var targets=[document.getElementById('contact'),document.querySelector('.hero-cta a[data-cta-location="hero"]')].filter(Boolean);
+    var targets=[document.getElementById('contact')].filter(Boolean);
     if(targets.length&&'IntersectionObserver' in window){
       var visible=new Set();
       var observer=new IntersectionObserver(function(items){items.forEach(function(item){if(item.isIntersecting)visible.add(item.target);else visible.delete(item.target);});mobile.hidden=visible.size>0;});
