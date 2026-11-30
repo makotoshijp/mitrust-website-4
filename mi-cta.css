@@ -26,3 +26,23 @@
  .mi-cta-actions{gap:10px}
 }
 @media(max-width:480px){.mi-cta-actions .btn{width:100%}.mi-cta-band{padding-inline:8px}}
+
+/* Standalone pages and compact homepage navigation */
+.mi-detail-hero{padding-block:clamp(32px,5vw,60px) clamp(32px,5vw,56px);border-bottom:1px solid var(--line);background:var(--paper)}
+.mi-detail-breadcrumb{display:flex;gap:10px;align-items:center;font-size:11.5px;color:var(--steel);margin-bottom:24px}
+.mi-detail-breadcrumb a{border-bottom:1px solid var(--line-2)}
+.mi-detail-kicker{color:var(--seal-deep);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:12px}
+.mi-detail-hero h1{font-size:clamp(32px,5vw,54px);line-height:1.35;letter-spacing:.03em}
+.mi-detail-page .head-nav a[aria-current="page"]{color:var(--ink)}
+.mi-detail-page .head-nav a.nv[aria-current="page"]::after{width:100%}
+.mi-detail-page .section,.mi-detail-page .contact{padding-block:clamp(48px,7vw,88px)}
+.mi-home-overview{padding-block:clamp(48px,7vw,84px)}
+.mi-overview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(26px,4vw,42px);border-left:1px solid var(--line);border-top:1px solid var(--line)}
+.mi-overview-card{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(24px,3vw,38px);background:var(--card);border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.mi-overview-no{font-family:var(--numen);font-style:italic;color:var(--seal);font-size:15px}
+.mi-overview-en{font-size:10px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--steel);margin-top:12px}
+.mi-overview-card h3{font-size:clamp(22px,2.5vw,29px);margin-top:12px;line-height:1.5}
+.mi-overview-copy{font-size:14px;color:var(--ink-2);line-height:1.9;margin-top:14px;margin-bottom:22px;flex:1}
+.mi-overview-card .btn{white-space:normal;max-width:100%;min-height:46px;justify-content:center;text-align:center}
+.mi-home-contact{padding-block:clamp(60px,8vw,100px)}
+@media(max-width:760px){.mi-overview-grid{grid-template-columns:1fr}.mi-overview-card .btn{width:100%}.mi-detail-hero h1{font-size:clamp(30px,8vw,38px)}}
