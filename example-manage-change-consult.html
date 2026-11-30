@@ -855,6 +855,7 @@ br.mob{display:none}
     y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   })(window, document, "clarity", "script", "yqmvsru9r8");
 </script>
+<link rel="stylesheet" href="/mi-cta.css"/>
 </head><body id="top"><header class="site-head">
 <div class="container head-in">
 <a aria-label="MIトラスト合同会社 ホーム" class="brand" href="/">
@@ -868,7 +869,7 @@ br.mob{display:none}
 <a class="nv" href="/cases">実績・変革テーマ</a>
 <a class="nv" href="/founder">CEOプロフィール</a>
 <a class="nv" href="/about">会社概要</a>
-<a class="cta" href="/#contact">まず相談する</a>
+<a class="cta" href="/#contact" data-cta-location="header">まず相談する</a>
 </nav>
 <button aria-expanded="false" aria-label="メニューを開く" class="menu-btn" id="menuBtn"><span></span><span></span><span></span></button>
 </div>
@@ -876,7 +877,7 @@ br.mob{display:none}
 
 <div aria-label="モバイルメニュー" class="mobile-nav" id="mobileNav">
   <a href="/#solve">課題を構造化する</a><a href="/#approach">3層アプローチ</a><a href="/#services">4つの支援領域</a><a href="/#process">進め方</a><a href="/cases">支援実績・変革テーマ</a><a href="/founder">CEOプロフィール</a><a href="/about">会社概要</a>
-  <div class="m-sub"><a class="m-cta" href="/#contact">まず相談する</a></div>
+  <div class="m-sub"><a class="m-cta" href="/#contact" data-cta-location="mobile_menu">まず相談する</a></div>
 </div>
 
 <main>
@@ -927,7 +928,7 @@ MIトラストは、社内の前向きな変化を引き出し、戦略立案か
 </p>
 
 <div class="c-btn u-pb30">
-<a href="/#contact" class="c-btn-anchor">お問い合わせはこちら</a>
+<a href="/?topic=business#contact" class="c-btn-anchor" data-cta-location="article_intro" data-cta-topic="business">経営・事業変革について相談する</a>
 </div>
 </section>
 
@@ -1019,6 +1020,7 @@ AI活用を経営テーマとする場合、ツールの導入にとどまらず
 </div>
 </section>
 
+<div class="mi-cta-band"><p class="mi-cta-heading">貴社の課題に合わせてご相談いただけます。</p><div class="mi-cta-actions"><a class="btn btn-solid" href="/?topic=business#contact" data-cta-location="article_mid" data-cta-topic="business">このテーマについて相談する <span class="arr" aria-hidden="true">→</span></a></div></div>
 <section class="u-mb30 c-block">
 <h2 class="u-mb20 l-heading-secondary">組織変革プロセスの実行によって社内に生まれる具体的な変化</h2>
 <p class="u-m0 u-pb1em">
@@ -1072,6 +1074,7 @@ MIトラストでは、現在取り組んでいる変革テーマと支援の内
 <!--　本文ここまで　--> 
 
 <!--　コンテンツ一覧ここから　-->
+<div class="mi-cta-band"><p class="mi-cta-heading">記事のテーマを、貴社の変革につなげるために。</p><p class="mi-cta-copy">課題の整理や、具体的な進め方についてご相談いただけます。</p><div class="mi-cta-actions"><a class="btn btn-solid" href="/?topic=business#contact" data-cta-location="article_end" data-cta-topic="business">このテーマについて相談する <span class="arr" aria-hidden="true">→</span></a></div></div>
 <section class="u-mt50 c-linkblock">
 <div class="u-c-a">
 <h2 class="u-mb20">組織変革やAI活用の実践に役立つコラム一覧</h2>
@@ -1374,4 +1377,6 @@ p + .c-btn {margin-top: 30px;}
 <a href="/privacy">プライバシーポリシー</a>
 </div>
 </div>
-</footer><script>(function(){var head=document.querySelector('.site-head');var onScroll=function(){head.classList.toggle('scrolled',window.scrollY>8);};window.addEventListener('scroll',onScroll,{passive:true});onScroll();var btn=document.getElementById('menuBtn'),nav=document.getElementById('mobileNav');var toggle=function(open){btn.classList.toggle('open',open);nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');document.body.style.overflow=open?'hidden':'';};btn.addEventListener('click',function(){toggle(!nav.classList.contains('open'));});nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){toggle(false);});});})();</script></body></html>
+</footer><script>(function(){var head=document.querySelector('.site-head');var onScroll=function(){head.classList.toggle('scrolled',window.scrollY>8);};window.addEventListener('scroll',onScroll,{passive:true});onScroll();var btn=document.getElementById('menuBtn'),nav=document.getElementById('mobileNav');var toggle=function(open){btn.classList.toggle('open',open);nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');document.body.style.overflow=open?'hidden':'';};btn.addEventListener('click',function(){toggle(!nav.classList.contains('open'));});nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){toggle(false);});});})();</script><div class="mi-cta-mobile" data-mi-mobile><a class="mi-cta-mobile-link" href="/?topic=business#contact" data-cta-location="mobile_fixed" data-cta-topic="business">まず相談する <span class="arr" aria-hidden="true">→</span></a></div>
+<script src="/mi-cta.js" defer></script>
+</body></html>
