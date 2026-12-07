@@ -107,3 +107,9 @@
 .mi-expertise-actions{margin-top:clamp(24px,4vw,40px)}
 .mi-expertise-actions .btn{min-height:48px;white-space:normal;text-align:center;justify-content:center;max-width:100%}
 @media(max-width:760px){.mi-home-expertise .mi-overview-grid{grid-template-columns:1fr}.mi-home-expertise .mi-overview-card h3{font-size:clamp(21px,5.5vw,26px)}.mi-expertise-actions .btn{width:100%;max-width:420px}}
+
+/* Header logo: show the actual mark at native size, cropping transparent padding. */
+.site-head .brand{gap:12px}
+.site-head .brand img[src="/logo.png"]{display:block;flex:0 0 66px;width:66px;height:56px;max-width:none;object-fit:none;object-position:center}
+@media(max-width:760px){.site-head .brand{gap:10px;min-width:0}.site-head .brand img[src="/logo.png"]{flex-basis:64px;width:64px;height:54px}.site-head .brand .bn{min-width:0}.site-head .brand .bn-en{font-size:8.5px;letter-spacing:.19em}}
+@media(max-width:375px){.site-head .brand .bn-en{font-size:8px;letter-spacing:.12em}.site-head .head-in{gap:10px}}
