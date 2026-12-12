@@ -113,3 +113,19 @@
 .site-head .brand img[src="/logo.png"]{display:block;flex:0 0 66px;width:66px;height:56px;max-width:none;object-fit:none;object-position:center}
 @media(max-width:760px){.site-head .brand{gap:10px;min-width:0}.site-head .brand img[src="/logo.png"]{flex-basis:64px;width:64px;height:54px}.site-head .brand .bn{min-width:0}.site-head .brand .bn-en{font-size:8.5px;letter-spacing:.19em}}
 @media(max-width:375px){.site-head .brand .bn-en{font-size:8px;letter-spacing:.12em}.site-head .head-in{gap:10px}}
+
+/* Consultation clarity: additive changes only; existing SEO sections untouched. */
+.mi-brand-audience{font-size:clamp(13px,1.5vw,16px);font-weight:500;letter-spacing:.06em;color:var(--navy-txt);margin-bottom:clamp(12px,1.5vw,20px);line-height:1.6}
+.mi-founder-proof{font-size:13px;line-height:1.85;color:var(--ink-2);margin-top:18px;padding-left:14px;border-left:2px solid var(--seal)}
+.mi-home-consult-note{color:var(--navy-sub);font-size:13px;line-height:1.8;margin-top:16px}
+.mi-consult-flow{margin-top:clamp(24px,3vw,36px);text-align:left;border-top:1px solid var(--navy-line);padding-top:20px}
+.mi-consult-flow-title{font-size:14px;font-weight:700;color:var(--navy-txt);margin-bottom:12px;letter-spacing:.04em}
+.mi-consult-flow ol{list-style:none;margin:0;padding:0}
+.mi-consult-flow li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--navy-line)}
+.mi-consult-flow li>span{font-family:var(--numen);font-style:italic;font-size:17px;color:var(--seal-bright)}
+.mi-consult-flow li>p{font-size:13px;line-height:1.8;color:var(--navy-txt);margin:0}
+/* Existing non-consultation links remain accessible, but visually secondary. */
+.mi-question-close .btn[href="/challenges"],.mi-expertise-actions .btn[href="/services"],.mi-expertise-actions .btn[href="/cases"],.mi-cta-founder-actions .btn[href="/founder"]{background:transparent;color:var(--ink);border:1px solid transparent;padding:12px 4px;min-height:48px;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--line-2)}
+.mi-question-close .btn[href="/challenges"]:hover,.mi-expertise-actions .btn[href="/services"]:hover,.mi-expertise-actions .btn[href="/cases"]:hover,.mi-cta-founder-actions .btn[href="/founder"]:hover{background:transparent;border-color:transparent;color:var(--seal-deep);text-decoration-color:var(--seal-deep)}
+.mi-expertise-actions{gap:12px 32px}
+@media(max-width:760px){.mi-brand-hero{padding-block:clamp(34px,6vw,48px) clamp(36px,6vw,50px)}.mi-brand-kicker{margin-bottom:16px}.mi-brand-audience{font-size:12px;letter-spacing:.02em;margin-bottom:12px}.mi-brand-rule{margin:18px 0}.mi-consult-flow{margin-top:24px}.mi-expertise-actions{gap:4px}}
